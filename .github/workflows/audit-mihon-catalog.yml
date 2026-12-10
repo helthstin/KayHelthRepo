@@ -2,7 +2,7 @@ name: Auditar compatibilidad Mihon 0.21.3
 on:
   push:
     branches: ['fix/mihon-0213-catalog']
-    paths: ['.github/workflows/audit-mihon-catalog.yml']
+    paths: ['.github/workflows/audit-mihon-catalog.yml', 'index.json', 'repo.json', 'index.pb', 'index.min.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,6 +31,7 @@ jobs:
           from urllib.parse import urlparse
           sys.path.insert(0, "scripts")
           from index_pb2 import Index
+          from google.protobuf import json_format
           modern = json.loads(Path("index.json").read_text())
           legacy = json.loads(Path("index.min.json").read_text())
           meta = json.loads(Path("repo.json").read_text())["meta"]
@@ -41,6 +42,8 @@ jobs:
           print("DECLARED LEGACY:", meta["signingKeyFingerprint"])
           print("DECLARED PROTO:", binary.signingKey)
           problems = []
+          if binary != json_format.Parse(Path("index.json").read_text(), Index()):
+              problems.append("Protobuf differs from full modern JSON")
           if expected != meta["signingKeyFingerprint"].lower() or expected != binary.signingKey.lower():
               problems.append("Different fingerprints across formats")
           def modern_map():
