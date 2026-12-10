@@ -1,0 +1,83 @@
+name: Auditar compatibilidad Mihon 0.21.3
+on:
+  push:
+    branches: ['fix/mihon-0213-catalog']
+    paths: ['.github/workflows/audit-mihon-catalog.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/fix/mihon-0213-catalog'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Comprobar firmas, paquetes y tres formatos publicados
+        shell: bash
+        run: |
+          set -euo pipefail
+          export APKSIGNER="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          export AAPT="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)"
+          test -x "$APKSIGNER"
+          test -x "$AAPT"
+          python3 -m pip install 'protobuf==5.29.5' 'grpcio-tools==1.71.0'
+          python3 -m grpc_tools.protoc -Iscripts --python_out=scripts scripts/index.proto
+          python3 - <<'PY'
+          import collections, json, os, re, subprocess, sys
+          from pathlib import Path
+          from urllib.parse import urlparse
+          sys.path.insert(0, "scripts")
+          from index_pb2 import Index
+          modern = json.loads(Path("index.json").read_text())
+          legacy = json.loads(Path("index.min.json").read_text())
+          meta = json.loads(Path("repo.json").read_text())["meta"]
+          binary = Index.FromString(Path("index.pb").read_bytes())
+          expected = modern["signingKey"].lower()
+          print("DECLARED JSON:", expected)
+          print("DECLARED LEGACY:", meta["signingKeyFingerprint"])
+          print("DECLARED PROTO:", binary.signingKey)
+          problems = []
+          if expected != meta["signingKeyFingerprint"].lower() or expected != binary.signingKey.lower():
+              problems.append("Different fingerprints across formats")
+          def modern_map():
+              return {e["packageName"]: (int(e["versionCode"]), e["versionName"], Path(urlparse(e["resources"]["apkUrl"]).path).name, [(int(s["id"]), s["language"]) for s in e["sources"]]) for e in modern["extensionList"]["extensions"]}
+          m = modern_map()
+          l = {e["pkg"]: (int(e["code"]), e["version"], e["apk"], [(int(s["id"]), s["lang"]) for s in (e.get("sources") or [])]) for e in legacy}
+          b = {e.packageName: (e.versionCode, e.versionName, Path(urlparse(e.resources.apkUrl).path).name, [(s.id, s.language) for s in e.sources]) for e in binary.extensionList.extensions}
+          print("COUNTS modern legacy protobuf:", len(m), len(l), len(b))
+          for pkg in sorted(set(m) | set(l) | set(b)):
+              if m.get(pkg) != l.get(pkg) or m.get(pkg) != b.get(pkg):
+                  problems.append("Index mismatch: " + pkg)
+          groups = collections.defaultdict(list)
+          for pkg, (code, version, name, sources) in sorted(m.items()):
+              apk = Path("apk") / name
+              if not apk.is_file():
+                  problems.append("Missing APK: " + name)
+                  continue
+              result = subprocess.run([os.environ["APKSIGNER"], "verify", "--print-certs", str(apk)], capture_output=True, text=True)
+              certs = re.findall(r"certificate SHA-256 digest: ([0-9a-fA-F]+)", result.stdout)
+              certs = [x.lower() for x in certs]
+              if result.returncode or not certs:
+                  problems.append("Invalid certificate: " + name)
+                  print(result.stderr[:500])
+                  continue
+              for cert in certs:
+                  groups[cert].append(pkg)
+              print("APK", pkg, version, "CERT", ",".join(certs), "MATCH", expected in certs)
+              if expected not in certs:
+                  problems.append("Signing key mismatch: " + pkg)
+              badging = subprocess.check_output([os.environ["AAPT"], "dump", "badging", str(apk)], text=True)
+              header = next((x for x in badging.splitlines() if x.startswith("package:")), "")
+              if f"name='{pkg}'" not in header or f"versionCode='{code}'" not in header or f"versionName='{version}'" not in header:
+                  problems.append("Manifest mismatch: " + pkg + " " + header)
+          for cert, packages in groups.items():
+              print("CERT GROUP:", cert, "COUNT:", len(packages))
+          for p in problems:
+              print("ISSUE:", p)
+          print("AUDIT COMPLETE; issues:", len(problems))
+          if problems:
+              sys.exit(1)
+          PY
