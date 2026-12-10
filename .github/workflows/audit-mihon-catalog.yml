@@ -26,7 +26,7 @@ jobs:
           python3 -m pip install 'protobuf==5.29.5' 'grpcio-tools==1.71.0'
           python3 -m grpc_tools.protoc -Iscripts --python_out=scripts scripts/index.proto
           python3 - <<'PY'
-          import collections, json, os, re, subprocess, sys
+          import collections, gzip, json, os, re, subprocess, sys
           from pathlib import Path
           from urllib.parse import urlparse
           sys.path.insert(0, "scripts")
@@ -34,7 +34,8 @@ jobs:
           modern = json.loads(Path("index.json").read_text())
           legacy = json.loads(Path("index.min.json").read_text())
           meta = json.loads(Path("repo.json").read_text())["meta"]
-          binary = Index.FromString(Path("index.pb").read_bytes())
+          raw = Path("index.pb").read_bytes()
+          binary = Index.FromString(gzip.decompress(raw) if raw.startswith(bytes.fromhex("1f8b")) else raw)
           expected = modern["signingKey"].lower()
           print("DECLARED JSON:", expected)
           print("DECLARED LEGACY:", meta["signingKeyFingerprint"])
