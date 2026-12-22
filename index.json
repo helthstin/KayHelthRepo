@@ -377,12 +377,12 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-all.mangafire-v1.6.34.apk",
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-all.mangafire-v1.6.44.apk",
           "iconUrl": "https://raw.githubusercontent.com/helthstin/kairead-extensions-source/main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106034,
-        "versionName": "1.6.34",
+        "versionCode": 106044,
+        "versionName": "1.6.44",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
