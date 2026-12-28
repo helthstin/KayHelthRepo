@@ -51,12 +51,12 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.ikigaimangas-v1.6.47.apk",
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.ikigaimangas-v1.6.50.apk",
           "iconUrl": "https://raw.githubusercontent.com/helthstin/kairead-extensions-source/main/src/es/ikigaimangas/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106047,
-        "versionName": "1.6.47",
+        "versionCode": 106050,
+        "versionName": "1.6.50",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
