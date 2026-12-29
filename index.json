@@ -433,12 +433,12 @@
         "name": "Submanhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.submanhwa",
         "resources": {
-          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.submanhwa-v1.6.3.apk",
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.submanhwa-v1.6.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/helthstin/kairead-extensions-source/main/src/es/submanhwa/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106003,
-        "versionName": "1.6.3",
+        "versionCode": 106004,
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -949,12 +949,12 @@
         "name": "Weeb Central",
         "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
         "resources": {
-          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-en.weebcentral-v1.6.25.apk",
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-en.weebcentral-v1.6.26.apk",
           "iconUrl": "https://raw.githubusercontent.com/helthstin/kairead-extensions-source/main/src/en/weebcentral/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106025,
-        "versionName": "1.6.25",
+        "versionCode": 106026,
+        "versionName": "1.6.26",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
