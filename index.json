@@ -1130,6 +1130,26 @@
             "homeUrl": "https://lectortaurus.com"
           }
         ]
+      },
+      {
+        "name": "AnimeBbg",
+        "packageName": "eu.kanade.tachiyomi.extension.es.animebbg",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.animebbg-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/73b1c80cc909280102ba5ebe53fac97ab51c1866/src/es/animebbg/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106002,
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 6594879625133134594,
+            "name": "AnimeBbg",
+            "language": "es",
+            "homeUrl": "https://animebbg.net"
+          }
+        ]
       }
     ]
   }
