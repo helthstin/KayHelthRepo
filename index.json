@@ -1150,6 +1150,166 @@
             "homeUrl": "https://animebbg.net"
           }
         ]
+      },
+      {
+        "name": "Manga TV",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangatv",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.mangatv-v1.6.8.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/mangatv/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106008,
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 7214040353404261084,
+            "name": "Manga  TV",
+            "language": "es",
+            "homeUrl": "https://mangatv.net"
+          }
+        ]
+      },
+      {
+        "name": "Manga Mukai",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangashiina",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.mangashiina-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/mangashiina/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106003,
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 711368877221654433,
+            "name": "Manga Mukai",
+            "language": "es",
+            "homeUrl": "https://mangamukai.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaVault",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangavault",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.mangavault-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/mangavault/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106002,
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 568182773829502484,
+            "name": "MangaVault",
+            "language": "es",
+            "homeUrl": "https://mangavault.lat"
+          }
+        ]
+      },
+      {
+        "name": "LectorFenix",
+        "packageName": "eu.kanade.tachiyomi.extension.es.lectormonline",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.lectormonline-v1.6.7.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/lectormonline/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106007,
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 4234224579308349686,
+            "name": "LectorFenix",
+            "language": "es",
+            "homeUrl": "https://lectorfenix.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaKo",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangako",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.mangako-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/mangako/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 3063929815351969628,
+            "name": "MangaKo",
+            "language": "es",
+            "homeUrl": "https://mangako.xyz"
+          }
+        ]
+      },
+      {
+        "name": "RDManhua",
+        "packageName": "eu.kanade.tachiyomi.extension.es.rdmanhua",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.rdmanhua-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/rdmanhua/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 5475437291849326563,
+            "name": "RDManhua",
+            "language": "es",
+            "homeUrl": "https://rdmanhua.com"
+          }
+        ]
+      },
+      {
+        "name": "SkyMangas",
+        "packageName": "eu.kanade.tachiyomi.extension.es.skymangas",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.skymangas-v1.6.3.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/skymangas/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106003,
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 4603660728091602676,
+            "name": "SkyMangas",
+            "language": "es",
+            "homeUrl": "https://skymangas.com"
+          }
+        ]
+      },
+      {
+        "name": "Plot Twist No Fansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.plottwistnofansub",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.plottwistnofansub-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/plottwistnofansub/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 6935004473807791201,
+            "name": "Plot Twist No Fansub",
+            "language": "es",
+            "homeUrl": "https://plotnofansub.com"
+          }
+        ]
       }
     ]
   }
