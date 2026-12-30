@@ -1310,6 +1310,106 @@
             "homeUrl": "https://plotnofansub.com"
           }
         ]
+      },
+      {
+        "name": "MegaBanana",
+        "packageName": "eu.kanade.tachiyomi.extension.es.megabanana",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.megabanana-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/552bd41e44a6dcaba8ac9b617834d8f049c4b39d/src/es/megabanana/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": 8432185452115232481,
+            "name": "MegaBanana",
+            "language": "es",
+            "homeUrl": "https://megabanana.mx"
+          }
+        ]
+      },
+      {
+        "name": "Monopoly Scan",
+        "packageName": "eu.kanade.tachiyomi.extension.es.monopolymanhua",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.monopolymanhua-v1.6.61.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/552bd41e44a6dcaba8ac9b617834d8f049c4b39d/src/es/monopolymanhua/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106061,
+        "versionName": "1.6.61",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 5862188113261788590,
+            "name": "Monopoly Scan",
+            "language": "es",
+            "homeUrl": "https://monopolymanhua.com"
+          }
+        ]
+      },
+      {
+        "name": "ONF MANGAS",
+        "packageName": "eu.kanade.tachiyomi.extension.es.onfmangas",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.onfmangas-v1.6.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/552bd41e44a6dcaba8ac9b617834d8f049c4b39d/src/es/onfmangas/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106015,
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 438553037668091848,
+            "name": "ONF MANGAS",
+            "language": "es",
+            "homeUrl": "https://onfmangas.com"
+          }
+        ]
+      },
+      {
+        "name": "SpnManga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.spnmanga",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.spnmanga-v1.6.2.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/552bd41e44a6dcaba8ac9b617834d8f049c4b39d/src/es/spnmanga/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106002,
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": 8680653475935544022,
+            "name": "SpnManga",
+            "language": "es",
+            "homeUrl": "https://www.spnmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Tv y Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.tvymanga",
+        "resources": {
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.tvymanga-v1.6.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/552bd41e44a6dcaba8ac9b617834d8f049c4b39d/src/es/tvymanga/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 106001,
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": 7347819692329027089,
+            "name": "Tv y Manga",
+            "language": "es",
+            "homeUrl": "https://tvymanga3.com"
+          }
+        ]
       }
     ]
   }
