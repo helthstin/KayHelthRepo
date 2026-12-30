@@ -1295,12 +1295,12 @@
         "name": "Plot Twist No Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.plottwistnofansub",
         "resources": {
-          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.plottwistnofansub-v1.6.1.apk",
+          "apkUrl": "https://helthstin.github.io/KayHelthRepo/apk/kairead-es.plottwistnofansub-v1.6.2.apk",
           "iconUrl": "https://raw.githubusercontent.com/helthstin/kayhelthrepomodern/4eea82b0b7a76d1e00080d50d6b0a20288cb3dbe/src/es/plottwistnofansub/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
-        "versionCode": 106001,
-        "versionName": "1.6.1",
+        "versionCode": 106002,
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
